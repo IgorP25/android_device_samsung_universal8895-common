@@ -205,10 +205,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PROPERTY_OVERRIDES += ro.zygote.disable_gl_preload=1
 
 # ADB Debug
-#PRODUCT_PROPERTY_OVERRIDES += \
-#    persist.sys.usb.config=mtp,adb \
-#    persist.vendor.usb.config=mtp,adb \
-#    ro.debuggable=1
+PRODUCT_PROPERTY_OVERRIDES += \
+    persist.sys.usb.config=mtp,adb \
+    persist.vendor.usb.config=mtp,adb \
+    ro.debuggable=1
 
 # Power
 PRODUCT_PACKAGES += \
